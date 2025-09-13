@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crystal Wings - Business Website</title>
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+line-height: 1.6;
+background-colour: #fefcff;
+color: #333;
+}
+header {
+background: linear-gradient(135deg, #a78bfa, #4c6ef5);
+color: white;
+padding: 20px 0;
+text-align: center;
+}
+header h1 {
+margin: 0;
+font-size: 2.2em;
+}
+nav {
+margin-top: 10px;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-weight: 600;
+transition: color 0.3s;
+}
+nav a:hover {
+color: #ffe066;
+}
+.hero {
+background: url('bad1177a-2b3c-4c23-a74b-391c2508a42d.jpeg') no-repeat center center/cover;
+color: white;
+text-align: center;
+padding: 100px 20px;
+position: relative;
+}
+.hero::after {
+content: "";
+position: absolute;
+top: 0; left: 0; right: 0; bottom: 0;
+background: rgba(0, 0, 0, 0.4);
+}
+.hero h2, .hero p {
+position: relative;
+z-index: 1;
+}
+.hero h2 {
+font-size: 2.8em;
+margin-bottom: 10px;
+}
+.container {
+width: 90%;
+max-width: 1100px;
+margin: auto;
+padding: 40px 20px;
+}
+.section {
+margin-bottom: 50px;
+}
+.section h2 {
+text-align: center;
+margin-bottom: 20px;
+color: #4c6ef5;
+font-size: 2em;
+}
+.services {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+}
+.card {
+background: white;
+padding: 20px;
+margin: 10px;
+flex: 1 1 250px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+text-align: center;
+transition: transform 0.3s;
+}
+.card:hover {
+transform: translateY(-8px);
+}
+.card h3 {
+margin-bottom: 10px;
+color: #4c6ef5;
+}
+.contact {
+text-align: center;
+}
+.contact a {
+color: #4c6ef5;
+text-decoration: none;
+font-weight: 600;
+}
+.contact a:hover {
+text-decoration: underline;
+}
+footer {
+background: #333;
+color: white;
+text-align: center;
+padding: 15px;
+}
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+<h1>Crystal Wings</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#services">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+<h2>Welcome to Crystal Wings</h2>
+<p>400+ happy clients | Unique custom creations | Exclusive trading</p>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section container">
+<h2>About Me</h2>
+<p>
+Hi, I’m <strong>Varalika</strong>, the creator of <strong>Crystal Wings</strong>. 
+I design personalized and unique products with love. 
+From custom bouncy balls to dreamy flamingo popsicle soap bars, I make every item 
+special for you. My mission is to bring joy, creativity, and style to everyday life.
+</p>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="section container">
+<h2>My Products</h2>
+<div class="services">
+<div class="card">
+<h3>🎨 Customised Bouncy Ball</h3>
+<p>Colour-wise customised. Trade or ₹80 for 1.</p>
+</div>
+<div class="card">
+<h3>🦩 Flamingo Popsicle Soap</h3>
+<p>A dreamy favourite! Trade or ₹650.</p>
+</div>
+<div class="card">
+<h3>✨ Exclusive Trading</h3>
+<p>Swap your favourite items with me. Creativity has no limits!</p>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section container contact">
+<h2>Contact Me</h2>
+<p>Email: <a href="mailto:crystalwings@varalika.com">crystalwings@varalika.com</a></p>
+<p>Phone: +91-9876543210</p>
+<p>Follow me on Instagram: <a href="#">@crystal_wings_40</a></p>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2025 Crystal Wings | Designed with ❤️ by Varalika</p>
+</footer>
+</body>
+</html>
